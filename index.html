@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+</head>
+<body>
+    <h1> Student Management System</h1>
+    <input type="text" id="search" placeholder="Search Student...">
+    <form id="studentForm">
+        <input type="text" id="name" placeholder="Student Name">
+        <input type="text" id="roll" placeholder="Roll Number">
+        <input type="number" id="age" placeholder="Age">
+        <input type="text" id="course" placeholder="Course">
+        <input type="email" id="email" placeholder="Email">
+        <input type="text" id="search" placeholder="Search by Name, Roll Number, or Course...">
+        <button type="submit">Add Student</button>
+    </form>
+    <p id="message"></p>
+   <h3>Total Students: <span id="count">0</span></h3>
+    <p id="empty">No Students Found</p>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Roll No</th>
+                <th>Age</th>
+                <th>Course</th>
+                <th>Email</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="studentList">
+        </tbody>
+    </table>
+    <script src="app.js"></script>
+</body>
+</html>
+</body>
+</html>
